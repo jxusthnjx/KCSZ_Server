@@ -1,0 +1,66 @@
+# ============================================================
+# 课程思政素材库公开仓库忽略规则
+# 只提交源码、配置模板、文档和测试；运行数据与密钥不得入库
+# ============================================================
+
+# ---- 操作系统与编辑器 ----
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+.claude/
+.cursor/
+.codex/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage/
+htmlcov/
+.venv/
+venv/
+env/
+flaskapi/flaskvenv/
+
+# ---- 密钥与本地环境 ----
+.secrets/
+**/.secrets/
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.p12
+nssmlog/
+
+# ---- 运行日志 ----
+logs/
+flaskapi/logs/
+*.log
+
+# ---- 运行数据与上传文件 ----
+flaskapi/static/
+uploads/
+
+# ---- 前端依赖与构建产物 ----
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+.eslintcache
+
+# ---- 历史数据、内部资料和备份 ----
+article.sql
+服务器配置.md
+*.bak
+*.orig
+*.old

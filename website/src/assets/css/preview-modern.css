@@ -1,0 +1,237 @@
+.preview-hero {
+  padding: 28px 0 32px;
+}
+
+.preview-hero .pub-hero__main {
+  max-width: 1020px;
+}
+
+.preview-title {
+  margin-bottom: 15px;
+  font-size: clamp(24px, 2.8vw, 34px);
+  line-height: 1.5;
+  letter-spacing: 1px;
+}
+
+.preview-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  margin-top: 4px;
+}
+
+.preview-meta span {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  color: #f7e7ca;
+  font-size: 12.5px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(246, 220, 165, 0.24);
+  border-radius: 999px;
+}
+
+.preview-content {
+  padding-top: 26px;
+  padding-bottom: 50px;
+}
+
+.preview-shell {
+  max-width: 1060px;
+}
+
+.preview-card {
+  padding: 30px 34px 34px;
+  overflow: hidden;
+}
+
+.preview-section-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 16px;
+  color: #6d2325;
+  font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.preview-section-title::before {
+  display: inline-block;
+  width: 4px;
+  height: 19px;
+  content: '';
+  background: linear-gradient(180deg, #e0ad57, #b2131c);
+  border-radius: 3px;
+}
+
+.preview-intro {
+  padding: 18px 22px;
+  margin-bottom: 26px;
+  background: linear-gradient(135deg, #fff8e9 0%, #fff1e2 100%);
+  border: 1px solid #f0dfc1;
+  border-left: 4px solid #d2a052;
+  border-radius: 12px;
+}
+
+.preview-intro .preview-section-title {
+  margin-bottom: 10px;
+  color: #8b4e28;
+  font-size: 17px;
+}
+
+.preview-intro .preview-section-title::before {
+  height: 16px;
+}
+
+.preview-intro p {
+  margin: 0;
+  color: #6d5243;
+  font-size: 15.5px;
+  line-height: 1.9;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.preview-video-section {
+  margin-bottom: 28px;
+}
+
+.preview-video-frame {
+  position: relative;
+  width: 100%;
+  max-width: 960px;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #000;
+  border: 1px solid #e1c58f;
+  border-radius: 14px;
+  box-shadow: 0 10px 26px rgba(70, 22, 15, 0.16);
+}
+
+.preview-video-frame .vue3-video-player {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.preview-body-section {
+  padding-top: 24px;
+  border-top: 1px dashed #eadbc5;
+}
+
+.preview-page .html-output {
+  color: #4b3932;
+  font-family: 'Microsoft YaHei', '微软雅黑', sans-serif;
+  font-size: 17px;
+  line-height: 1.95;
+  word-break: break-word;
+}
+
+.preview-page .html-output p {
+  margin: 0 0 16px;
+  line-height: 1.95;
+}
+
+.preview-page .html-output h1,
+.preview-page .html-output h2,
+.preview-page .html-output h3,
+.preview-page .html-output h4 {
+  margin: 24px 0 14px;
+  color: #7c1d20;
+  font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.preview-page .html-output h1 { font-size: 26px; }
+.preview-page .html-output h2 { font-size: 23px; }
+.preview-page .html-output h3 { font-size: 20px; }
+
+.preview-page .html-output img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 16px auto;
+  border-radius: 10px;
+}
+
+.preview-page .html-output a {
+  color: #b41620;
+  text-decoration: underline;
+}
+
+.preview-page .html-output blockquote {
+  padding: 14px 18px;
+  margin: 18px 0;
+  color: #7b5c4a;
+  background: #fff6e8;
+  border-left: 4px solid #d4a34b;
+  border-radius: 0 8px 8px 0;
+}
+
+.preview-page .html-output ul,
+.preview-page .html-output ol {
+  padding-left: 1.5em;
+  margin: 0 0 16px;
+}
+
+.preview-page .html-output li {
+  margin: 6px 0;
+}
+
+.preview-page .html-output table {
+  width: 100%;
+  max-width: 100%;
+  margin: 16px 0;
+  border-collapse: collapse;
+}
+
+.preview-page .html-output th,
+.preview-page .html-output td {
+  padding: 9px 12px;
+  border: 1px solid #eadbc5;
+}
+
+.preview-page .html-output th {
+  color: #6d2325;
+  background: #fff4e2;
+}
+
+.preview-page .html-output video,
+.preview-page .html-output iframe {
+  max-width: 100%;
+}
+
+.preview-author {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-top: 18px;
+  margin-top: 26px;
+  color: #8b6f60;
+  font-size: 13.5px;
+  border-top: 1px dashed #eadbc5;
+}
+
+.preview-author strong {
+  color: #5a3029;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .preview-card {
+    padding: 20px 16px 24px;
+  }
+
+  .preview-intro {
+    padding: 15px 16px;
+  }
+
+  .preview-page .html-output {
+    font-size: 16px;
+  }
+}

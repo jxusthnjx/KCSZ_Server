@@ -1,0 +1,7 @@
+__pycache__/
+flaskvenv/
+static/
+logs/
+.secrets/
+nssmlog/
+.claude/
