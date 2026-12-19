@@ -64,3 +64,6 @@ article.sql
 *.bak
 *.orig
 *.old
+
+# ---- 历史数据库升级脚本（仅供已有部署运维使用，不进入公开仓库） ----
+flaskapi/sql/migrations/

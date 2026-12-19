@@ -69,7 +69,6 @@ npm run build
 KCSZ_Server/
 ├── flaskapi/                 # Flask 后端 API
 │   ├── app/
-│   ├── sql/migrations/       # 数据库增量升级脚本
 │   ├── tests/                # 接口权限和数据范围测试
 │   ├── Pipfile
 │   ├── requirements.lock.txt
