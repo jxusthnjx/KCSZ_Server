@@ -9,7 +9,7 @@
           <div class="pub-hero__eyebrow">立德树人 · 三全育人</div>
           <h1 class="pub-hero__title">关于网站</h1>
           <p class="pub-hero__desc">
-            汇聚优质课程思政资源，服务师生教学与学习，让思政教育润物无声、育人有形
+            让思政元素融入课程、融入课堂、融入成长，让每一次学习都成为润物无声的育人过程
           </p>
         </div>
         <div class="pub-hero__badge">课程思政素材库</div>
@@ -21,28 +21,28 @@
         <div class="about-stats">
           <div class="about-stat-card">
             <div class="stat-icon"><el-icon><Collection /></el-icon></div>
-            <div>
+            <div class="stat-content">
               <countup class="stat-number" :end="totalcount" />
               <div class="stat-label">素材总数</div>
             </div>
           </div>
           <div class="about-stat-card">
             <div class="stat-icon"><el-icon><VideoCameraFilled /></el-icon></div>
-            <div>
+            <div class="stat-content">
               <countup class="stat-number" :end="video_count" />
               <div class="stat-label">视频总数</div>
             </div>
           </div>
           <div class="about-stat-card">
             <div class="stat-icon"><el-icon><View /></el-icon></div>
-            <div>
+            <div class="stat-content">
               <countup class="stat-number" :end="view_count" />
               <div class="stat-label">访问量</div>
             </div>
           </div>
           <div class="about-stat-card">
             <div class="stat-icon"><el-icon><Timer /></el-icon></div>
-            <div>
+            <div class="stat-content">
               <span class="stat-number stat-time" ref="countupRef">0 天 00:00:00</span>
               <div class="stat-label">网站运行</div>
             </div>
@@ -55,33 +55,39 @@
               <span class="head-icon"><el-icon><Reading /></el-icon></span>
               <div>
                 <h2>网站简介</h2>
-                <p>综合性思政教育平台</p>
+                <p>汇聚思政资源 · 服务教学成长</p>
               </div>
             </div>
             <div class="about-text">
               <p>
-                广东省岭南工商第一技师学院思政素材库是一个综合性思政教育平台，旨在系统整合与提供涵盖国家意识、职业素养、人文素养、技术思想、工匠精神、创新创业等关键领域的思政教育资源。
+                广东省岭南工商第一技师学院课程思政素材库，是面向全院师生建设的思政教育资源平台。平台汇聚国家意识、职业素养、人文素养、技术思想、工匠精神、创新创业等主题的图文、视频与红色电影资源，支持分类浏览、专题学习和站内检索，让优质思政素材随手可得。
               </p>
               <p>
-                它不仅作为丰富的素材库服务于师生教学与学习，更通过“在线投稿”功能鼓励师生共建共享，持续扩充内容。网站承载着学院“立德树人，三全育人”的核心教育理念，致力于通过全方位、全过程的育人方式，提升学生的思想政治素质和综合素养，培养德才兼备的高素质技术技能人才。
+                平台坚持“立德树人”根本任务，围绕“三全育人”理念，鼓励师生通过在线投稿共建共享。所有投稿均经过系部初审、思政教学部复审、党办终审三级把关后发布，力求把思政元素自然融入专业课程、课堂教学与校园文化，为培养德才兼备的高素质技术技能人才提供持续、鲜活的内容支撑。
               </p>
+            </div>
+            <div class="about-values" aria-label="网站理念">
+              <span>立德树人</span>
+              <span>三全育人</span>
+              <span>共建共享</span>
+              <span>数字赋能</span>
             </div>
             <div class="about-info-grid">
               <div class="info-tile">
                 <span class="info-label">指导部门</span>
-                <strong>学院党委 / 思想政治课教学部 / 各二级学院</strong>
+                <strong>学院党委 · 思想政治课教学部<br />各二级学院</strong>
               </div>
               <div class="info-tile">
                 <span class="info-label">内容支持</span>
                 <strong>各院系师生投稿，经三级审核发布</strong>
               </div>
               <div class="info-tile">
-                <span class="info-label">发布规范</span>
-                <strong>注明来源，遵循知识共享规范</strong>
+                <span class="info-label">内容方向</span>
+                <strong>思想引领 · 专业融合 · 文化浸润 · 实践育人</strong>
               </div>
               <div class="info-tile">
                 <span class="info-label">上线时间</span>
-                <strong>2025 年 6 月 19 日正式运行</strong>
+                <strong>2025 年 6 月 18 日正式运行</strong>
               </div>
             </div>
           </section>
@@ -91,70 +97,51 @@
               <span class="head-icon"><el-icon><Monitor /></el-icon></span>
               <div>
                 <h2>开源声明</h2>
-                <p>开放源码，共同学习</p>
+                <p>开放源码 · 教学相长</p>
               </div>
             </div>
             <p class="opensource-lead">
-              本网站采用前后端分离技术，提供 RESTful 风格接口，后端使用 Python 语言、Flask 框架；前端使用 Vue3 框架、Element Plus 组件库；数据库使用 PostgreSQL 17。为方便学生学习网站开发，现开放所有源码。
+              本项目是一个前后端分离的全栈教学实践项目：前端基于 Vue 3、Vite 与 Element Plus，后端基于 Python、Flask 与 PostgreSQL 17。开放完整源码，希望为同学们学习网站开发、数据库应用和团队协作提供一份真实可用的案例。
             </p>
-            <div class="opensource-links">
-              <a :href="baseUrl + '/apidocs'" target="_blank" rel="noopener" class="source-link">
-                <span class="source-icon is-red">API</span>
-                <span class="source-text">
-                  <strong>API 开放平台</strong>
-                  <span>查看接口文档与在线调试</span>
-                </span>
-                <span class="source-arrow">↗</span>
-              </a>
-              <a
-                href="https://gitee.com/jxusthnjx/lngs_flaskapi"
-                target="_blank"
-                rel="noopener"
-                class="source-link"
-              >
-                <span class="source-icon is-gold">后端</span>
-                <span class="source-text">
-                  <strong>后端源代码</strong>
-                  <span>lngs_flaskapi · Python / Flask</span>
-                </span>
-                <span class="source-arrow">↗</span>
-              </a>
-              <a
-                href="https://gitee.com/jxusthnjx/lngs_website"
-                target="_blank"
-                rel="noopener"
-                class="source-link"
-              >
-                <span class="source-icon is-red">前端</span>
-                <span class="source-text">
-                  <strong>前端源代码</strong>
-                  <span>lngs_website · Vue3 / Element Plus</span>
-                </span>
-                <span class="source-arrow">↗</span>
-              </a>
-              <a
-                href="https://gitee.com/jxusthnjx/lngs_flaskapi/blob/master/sql.sql"
-                target="_blank"
-                rel="noopener"
-                class="source-link"
-              >
-                <span class="source-icon is-gold">数据</span>
-                <span class="source-text">
-                  <strong>数据库源代码</strong>
-                  <span>sql.sql · PostgreSQL</span>
-                </span>
-                <span class="source-arrow">↗</span>
-              </a>
+            <div class="tech-tags" aria-label="项目技术栈">
+              <span>Vue 3</span>
+              <span>Flask</span>
+              <span>PostgreSQL</span>
+              <span>Vite</span>
+              <span>Element Plus</span>
+            </div>
+            <a
+              class="repo-link"
+              href="https://github.com/jxusthnjx/KCSZ_Server"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="前往 GitHub 查看课程思政素材库完整源码"
+            >
+              <span class="repo-mark" aria-hidden="true">GH</span>
+              <span class="repo-info">
+                <span class="repo-eyebrow">OPEN SOURCE · GITHUB</span>
+                <strong>KCSZ_Server</strong>
+                <span class="repo-desc">课程思政素材库完整源码 · Vue 3 + Flask</span>
+                <span class="repo-address">github.com/jxusthnjx/KCSZ_Server</span>
+              </span>
+              <span class="repo-action">查看源码 <span aria-hidden="true">↗</span></span>
+            </a>
+            <div class="license-note">
+              <div class="license-head">
+                <span class="license-badge">MIT</span>
+                <strong>开源许可证</strong>
+              </div>
+              <p>
+                源代码采用 MIT License 开放，欢迎学习、使用、修改与二次开发。再分发时请保留版权和许可声明，注明原作者为“广东省岭南工商第一技师学院”。课程素材、图片、视频等非代码资源不随许可证授权，其版权归原作者及学校所有。
+              </p>
             </div>
             <div class="opensource-footer">
-              访问
-              <a :href="docsUrl + '/#/tutorial/'" target="_blank" rel="noopener">文档手册</a>
-              学习如何二次开发，前往
-              <a href="https://gitee.com/jxusthnjx/discussions" target="_blank" rel="noopener">Gitee</a>
-              提交 issue 获得帮助。
+              <span class="footer-spark" aria-hidden="true">✦</span>
+              <span>教育的本质，是一棵树摇动另一棵树，一朵云推动另一朵云。愿这份开放与分享，连接更多热爱教学的同行者。</span>
             </div>
           </section>
         </div>
+
       </div>
     </main>
 
@@ -180,8 +167,26 @@ import Footer from '@/components/web/Footer.vue'
 const totalcount = ref(0)
 const video_count = ref(0)
 const view_count = ref(0)
-const baseUrl = import.meta.env.VITE_API_BASE_URL
-const docsUrl = import.meta.env.VITE_DOCS_URL
+
+const targetDate = new Date('2025-06-18T00:00:00')
+const countupRef = ref(null)
+let timer
+
+const getFormattedTime = () => {
+  const now = new Date()
+  const diff = now - targetDate
+  if (diff < 0) return '0 天 00:00:00'
+  const days = Math.floor(diff / (1000 * 60 * 60 * 24))
+  const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60))
+  const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60))
+  const seconds = Math.floor((diff % (1000 * 60)) / 1000)
+  return `${days} 天 ${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`
+}
+
+const updateTimer = () => {
+  if (!countupRef.value) return
+  countupRef.value.textContent = getFormattedTime()
+}
 
 onMounted(() => {
   getallcount().then((res) => {
@@ -201,58 +206,59 @@ onMounted(() => {
 onUnmounted(() => {
   clearInterval(timer)
 })
-
-const targetDate = new Date('2025-06-19T00:00:00')
-const countupRef = ref(null)
-let timer
-
-const getFormattedTime = () => {
-  const now = new Date()
-  const diff = now - targetDate
-  if (diff < 0) return '0 天 00:00:00'
-  const days = Math.floor(diff / (1000 * 60 * 60 * 24))
-  const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60))
-  const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60))
-  const seconds = Math.floor((diff % (1000 * 60)) / 1000)
-  return `${days} 天 ${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`
-}
-
-const updateTimer = () => {
-  if (!countupRef.value) return
-  countupRef.value.textContent = getFormattedTime()
-}
 </script>
 
 <style scoped>
 .about-content {
   padding-top: 28px;
+  padding-bottom: 48px;
+}
+
+.about-hero .pub-hero__desc {
+  max-width: 760px;
 }
 
 .about-stats {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
-  margin-bottom: 20px;
+  margin-bottom: 24px;
 }
 
 .about-stat-card {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 15px;
   padding: 21px 22px;
-  background: linear-gradient(180deg, #fffefb 0%, #fffaf5 100%);
+  overflow: hidden;
+  background: linear-gradient(145deg, #fffefb 0%, #fff9f2 100%);
   border: 1px solid #f0e2cf;
   border-radius: 16px;
   box-shadow: 0 4px 16px rgba(100, 30, 20, 0.045);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.about-stat-card::after {
+  position: absolute;
+  right: -28px;
+  bottom: -42px;
+  width: 116px;
+  height: 116px;
+  content: '';
+  background: radial-gradient(circle, rgba(221, 176, 95, 0.16) 0%, rgba(221, 176, 95, 0) 70%);
+  pointer-events: none;
 }
 
 .about-stat-card:hover {
-  box-shadow: 0 10px 24px rgba(130, 25, 25, 0.09);
-  transform: translateY(-3px);
+  border-color: #e8cfab;
+  box-shadow: 0 12px 26px rgba(130, 25, 25, 0.09);
+  transform: translateY(-4px);
 }
 
 .stat-icon {
+  position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -271,6 +277,12 @@ const updateTimer = () => {
   box-shadow: 0 6px 14px rgba(189, 132, 47, 0.22);
 }
 
+.stat-content {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+
 .stat-number {
   display: block;
   margin-bottom: 3px;
@@ -284,6 +296,7 @@ const updateTimer = () => {
 .stat-time {
   font-size: 20px;
   line-height: 1.72;
+  white-space: nowrap;
 }
 
 .stat-label {
@@ -294,15 +307,32 @@ const updateTimer = () => {
 
 .about-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: 20px;
-  align-items: start;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: 24px;
+  align-items: stretch;
 }
 
 .about-card {
   position: relative;
-  padding: 28px 30px;
+  display: flex;
+  flex-direction: column;
+  padding: 30px 32px;
   overflow: hidden;
+  background: linear-gradient(160deg, #fffefb 0%, #fffaf4 100%);
+  border: 1px solid #f0e2cf;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(100, 30, 20, 0.05);
+}
+
+.about-card::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 3px;
+  content: '';
+  background: linear-gradient(90deg, #c6202b 0%, #e4b45e 55%, #f2d79c 100%);
+  opacity: 0.78;
 }
 
 .about-card::after {
@@ -371,13 +401,37 @@ const updateTimer = () => {
   text-align: justify;
 }
 
+.about-text p:last-child {
+  margin-bottom: 0;
+}
+
+.about-values {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 19px;
+}
+
+.about-values span {
+  padding: 6px 12px;
+  color: #92462f;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  background: #fff4e4;
+  border: 1px solid #f0d6b0;
+  border-radius: 999px;
+}
+
 .about-info-grid {
   position: relative;
   z-index: 1;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
-  margin-top: 22px;
+  margin-top: 20px;
 }
 
 .info-tile {
@@ -388,6 +442,12 @@ const updateTimer = () => {
   background: #fff8ee;
   border: 1px solid #f2e4cf;
   border-radius: 12px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.info-tile:hover {
+  background: #fff5e7;
+  border-color: #e9d2ad;
 }
 
 .info-label {
@@ -402,67 +462,92 @@ const updateTimer = () => {
   font-size: 14px;
   font-weight: 600;
   line-height: 1.65;
+  text-wrap: balance;
 }
 
 .opensource-lead {
   position: relative;
   z-index: 1;
-  margin: 0 0 18px;
+  margin: 0 0 16px;
   color: #5e4a42;
   font-size: 15px;
   line-height: 1.9;
   text-align: justify;
 }
 
-.opensource-links {
+.tech-tags {
   position: relative;
   z-index: 1;
   display: flex;
-  flex-direction: column;
-  gap: 10px;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
 }
 
-.source-link {
+.tech-tags span {
+  padding: 5px 10px;
+  color: #786052;
+  font-size: 12px;
+  font-weight: 600;
+  background: #f8f3ec;
+  border: 1px solid #eadfd0;
+  border-radius: 8px;
+}
+
+.repo-link {
+  position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 12px 14px;
-  color: inherit;
+  gap: 15px;
+  padding: 18px;
+  overflow: hidden;
+  color: #fff;
   text-decoration: none;
-  background: #fffaf4;
-  border: 1px solid #f0e2cf;
-  border-radius: 12px;
-  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+  background: linear-gradient(135deg, #8e1119 0%, #b11a22 52%, #7d0d14 100%);
+  border: 1px solid rgba(112, 10, 16, 0.45);
+  border-radius: 16px;
+  box-shadow: 0 12px 26px rgba(116, 16, 20, 0.2);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.source-link:hover {
-  border-color: #e4bd7a;
-  box-shadow: 0 6px 16px rgba(130, 25, 25, 0.07);
-  transform: translateX(3px);
+.repo-link::before {
+  position: absolute;
+  top: -80px;
+  right: -60px;
+  width: 210px;
+  height: 210px;
+  content: '';
+  background: radial-gradient(circle, rgba(247, 205, 126, 0.22) 0%, rgba(247, 205, 126, 0) 68%);
+  pointer-events: none;
 }
 
-.source-icon {
+.repo-link:hover {
+  box-shadow: 0 16px 32px rgba(116, 16, 20, 0.28);
+  transform: translateY(-3px);
+}
+
+.repo-mark {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 42px;
-  height: 42px;
-  color: #fff6e7;
-  font-size: 12px;
-  font-weight: 700;
-  border-radius: 10px;
+  width: 52px;
+  height: 52px;
+  color: #6c1a12;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  background: linear-gradient(135deg, #f5d993, #dca64a);
+  border: 1px solid rgba(255, 245, 212, 0.55);
+  border-radius: 14px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45);
   flex-shrink: 0;
 }
 
-.source-icon.is-red {
-  background: linear-gradient(135deg, #c9232d, #8f0d16);
-}
-
-.source-icon.is-gold {
-  background: linear-gradient(135deg, #ddb05f, #bd842f);
-}
-
-.source-text {
+.repo-info {
+  position: relative;
+  z-index: 1;
   display: flex;
   flex: 1;
   flex-direction: column;
@@ -470,46 +555,132 @@ const updateTimer = () => {
   min-width: 0;
 }
 
-.source-text strong {
-  color: #4b2d28;
-  font-size: 14.5px;
+.repo-eyebrow {
+  margin-bottom: 3px;
+  color: #f3d58f;
+  font-size: 10.5px;
   font-weight: 700;
+  letter-spacing: 1.6px;
 }
 
-.source-text span {
-  overflow: hidden;
-  color: #a08878;
-  font-size: 12px;
-  text-overflow: ellipsis;
+.repo-info strong {
+  color: #fffaf0;
+  font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif;
+  font-size: 22px;
+  line-height: 1.25;
+  letter-spacing: 0.3px;
+}
+
+.repo-desc {
+  color: rgba(255, 247, 228, 0.8);
+  font-size: 12.5px;
+}
+
+.repo-address {
+  margin-top: 6px;
+  color: rgba(255, 247, 228, 0.58);
+  font-size: 11.5px;
+  letter-spacing: 0.2px;
+  word-break: break-all;
+}
+
+.repo-action {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 12px;
+  color: #fff3d3;
+  font-size: 12.5px;
+  font-weight: 600;
   white-space: nowrap;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 238, 190, 0.32);
+  border-radius: 999px;
+  flex-shrink: 0;
+  transition: color 0.2s ease, background-color 0.2s ease;
 }
 
-.source-arrow {
-  color: #c6a16a;
-  font-size: 17px;
-  transition: color 0.2s, transform 0.2s;
+.repo-link:hover .repo-action {
+  color: #74151a;
+  background: #f1cc80;
 }
 
-.source-link:hover .source-arrow {
-  color: #b41620;
-  transform: translate(2px, -2px);
+.license-note {
+  position: relative;
+  z-index: 1;
+  padding: 15px 16px;
+  margin-top: 16px;
+  background: #fff8ec;
+  border: 1px solid #f0e1c8;
+  border-radius: 14px;
+}
+
+.license-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 7px;
+}
+
+.license-badge {
+  display: inline-flex;
+  padding: 3px 9px;
+  color: #ffe6ad;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  background: #7c1d20;
+  border-radius: 6px;
+}
+
+.license-head strong {
+  color: #6d3d31;
+  font-size: 13.5px;
+}
+
+.license-note p {
+  margin: 0;
+  color: #7a6254;
+  font-size: 12.7px;
+  line-height: 1.8;
+  text-align: justify;
 }
 
 .opensource-footer {
   position: relative;
   z-index: 1;
-  padding-top: 16px;
-  margin-top: 18px;
-  color: #7c6558;
-  font-size: 13.5px;
-  line-height: 1.9;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding-top: 14px;
+  margin-top: 16px;
+  color: #8d6b56;
+  font-size: 12.5px;
+  line-height: 1.75;
   border-top: 1px dashed #eadbc5;
 }
 
-.opensource-footer a {
-  color: #b41620;
-  font-weight: 600;
-  text-decoration: underline;
+.footer-spark {
+  color: #d3a04a;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@media (max-width: 1100px) {
+  .about-stat-card {
+    padding: 19px 18px;
+    gap: 12px;
+  }
+
+  .stat-number {
+    font-size: 27px;
+  }
+
+  .stat-time {
+    font-size: 17px;
+  }
 }
 
 @media (max-width: 1000px) {
@@ -522,34 +693,92 @@ const updateTimer = () => {
   .about-stats {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-}
-
-@media (max-width: 640px) {
-  .about-stat-card {
-    padding: 16px 14px;
-    gap: 10px;
-  }
-
-  .stat-icon {
-    width: 40px;
-    height: 40px;
-    font-size: 20px;
-  }
 
   .stat-number {
-    font-size: 24px;
+    font-size: 30px;
   }
 
   .stat-time {
-    font-size: 15px;
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-content {
+    padding-top: 20px;
+    padding-bottom: 36px;
+  }
+
+  .about-stats {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .about-stat-card {
+    padding: 16px 18px;
+  }
+
+  .stat-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 21px;
+  }
+
+  .stat-number {
+    font-size: 26px;
+  }
+
+  .stat-time {
+    font-size: 18px;
+  }
+
+  .about-grid {
+    gap: 16px;
   }
 
   .about-card {
-    padding: 20px 18px;
+    padding: 22px 18px 24px;
+  }
+
+  .about-card-head h2 {
+    font-size: 21px;
   }
 
   .about-info-grid {
     grid-template-columns: 1fr;
+  }
+
+  .repo-link {
+    gap: 12px;
+    padding: 16px 15px;
+  }
+
+  .repo-mark {
+    width: 46px;
+    height: 46px;
+    font-size: 18px;
+  }
+
+  .repo-info strong {
+    font-size: 20px;
+  }
+
+}
+
+@media (max-width: 480px) {
+  .repo-link {
+    flex-wrap: wrap;
+  }
+
+  .repo-info {
+    flex-basis: calc(100% - 60px);
+  }
+
+  .repo-action {
+    justify-content: center;
+    width: 100%;
+    margin-top: 2px;
   }
 }
 </style>
